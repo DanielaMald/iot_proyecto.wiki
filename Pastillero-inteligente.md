@@ -45,6 +45,12 @@ Sensores de proximidad: Estos sensores pueden detectar la presencia de la mano o
 Sensores de temperatura y humedad: Algunos dispositivos incluyen sensores de temperatura y humedad para garantizar que los medicamentos se almacenen adecuadamente y se mantengan en condiciones óptimas.
 
 #### 4.2 Activadores
+
+Este proyecto requerirá de ciertos activadores para poder desempeñar sus funciones principales e interactuar con el usuario, entre los que se encuentran:
+
+* **Sensores**: Entre los activadores se encuentran los sensores, los cuales se encuentran ya listados anteriormente.
+* **Aplicación Móvil**: Se hará uso de una aplicación móvil como el medio visual más eficiente de recibir y transmitir información al usuario, pues las funciones serán diversas y complementarán las características principales del dispositivo IoT.
+* **Configuración de horarios**: El dispositivo contará con la posibilidad de establecer horarios de medicación, controlar las dosis de medicamentos y de reproducir recordatorios auditivos y visuales cuando llegue la hora de tomar una dosis, según los horarios.
 #### 4.3 APIs
 #### 4.4 Librerias
 
