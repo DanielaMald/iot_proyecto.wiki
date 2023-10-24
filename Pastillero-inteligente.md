@@ -5,10 +5,6 @@
 Actualmente, hemos notado los efectos que pueden surgir cuando un adulto mayor no sigue de forma correcta sus horarios de medicación, ya sea por olvido o, en algunos casos, por la falta de comprensión de las indicaciones médicas. Del mismo modo, pueden surgir tambien probabilidades de alguna sobredosis por causa de no saber como consumir correctamente el medicamento y mas si no hay una persona que pueda supervisar su cuidado. El manejo adecuado de la medicación es un factor importante en el bienestar y el descuido del mismo ocaciona efectos muy malos en la salud.
 
 
-
-
-
-
 ### 2.Antecedentes
 
 Prevalencia de la no adherencia: Estudios previos han demostrado que la falta de adherencia a la medicación es un problema común entre los adultos mayores. Esto puede deberse a varios factores, como la complejidad de los regímenes de medicación, los efectos secundarios, la falta de comprensión de las indicaciones y el olvido.
@@ -16,6 +12,7 @@ Prevalencia de la no adherencia: Estudios previos han demostrado que la falta de
 Consecuencias de la no adherencia: La no adherencia a la medicación en adultos mayores puede tener graves consecuencias para su salud. Puede llevar a un empeoramiento de las condiciones médicas, hospitalizaciones frecuentes y un mayor gasto en atención médica.
 
 Sobredosis y problemas de seguridad: La falta de comprensión de las indicaciones médicas puede llevar a la sobredosis de medicamentos, lo que puede ser peligroso, especialmente en adultos mayores que son más vulnerables a los efectos secundarios. Esto resalta la importancia de una correcta administración y supervisión de la medicación.
+https://www.who.int/es/news-room/fact-sheets/detail/la-salud-mental-y-los-adultos-mayores#:~:text=Para%20ello%20es%20imprescindible%20proporcionar%20a,y%20apoyo%20a%20quienes%20los%20atienden.&text=Para%20ello%20es%20imprescindible,a%20quienes%20los%20atienden.&text=es%20imprescindible%20proporcionar%20a,y%20apoyo%20a%20quienes
 
 Intervenciones para mejorar la adherencia: Se han desarrollado diversas estrategias y programas para abordar el problema de la adherencia a la medicación en adultos mayores. Estos incluyen recordatorios, envases de medicamentos con dosis predispuestas y la participación de cuidadores o familiares en el proceso de administración de medicamentos.
 
