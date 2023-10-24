@@ -10,7 +10,21 @@ Actualmente, hemos notado los efectos que pueden surgir cuando un adulto mayor n
 
 
 ### 2.Antecedentes
+
+Prevalencia de la no adherencia: Estudios previos han demostrado que la falta de adherencia a la medicación es un problema común entre los adultos mayores. Esto puede deberse a varios factores, como la complejidad de los regímenes de medicación, los efectos secundarios, la falta de comprensión de las indicaciones y el olvido.
+
+Consecuencias de la no adherencia: La no adherencia a la medicación en adultos mayores puede tener graves consecuencias para su salud. Puede llevar a un empeoramiento de las condiciones médicas, hospitalizaciones frecuentes y un mayor gasto en atención médica.
+
+Sobredosis y problemas de seguridad: La falta de comprensión de las indicaciones médicas puede llevar a la sobredosis de medicamentos, lo que puede ser peligroso, especialmente en adultos mayores que son más vulnerables a los efectos secundarios. Esto resalta la importancia de una correcta administración y supervisión de la medicación.
+
+Intervenciones para mejorar la adherencia: Se han desarrollado diversas estrategias y programas para abordar el problema de la adherencia a la medicación en adultos mayores. Estos incluyen recordatorios, envases de medicamentos con dosis predispuestas y la participación de cuidadores o familiares en el proceso de administración de medicamentos.
+
+Tecnología y salud digital: En los últimos años, ha habido un crecimiento en el uso de la tecnología y aplicaciones móviles para ayudar a los adultos mayores a recordar y administrar su medicación. Estas herramientas pueden ser útiles para mejorar la adherencia.
+
 #### 2.1 A quien afecta
+
+el no tener conocimiento sobre el uso de 
+
 #### 2.2 Que soluciones existen
 
 ### 3. Objetivo general
