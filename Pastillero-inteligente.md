@@ -34,7 +34,7 @@ el no tener conocimiento sobre el uso de
 ### 4. Requerimientos tecnicos
 #### 4.1 Sensores
 
-Sensores de peso: Estos sensores se encuentran en el dispensador y registran el peso del medicamento restante en el compartimento. Esto permite al dispositivo determinar si una dosis ha sido dispensada correctamente o no.
+Sensores de peso: Estos sensores se encuentran en el pastillero y registran el peso del medicamento restante en el compartimento. Esto permite al dispositivo determinar si una dosis ha sido dispensada correctamente o no.
 
 Sensores de puertas: Los sensores magnéticos o de otro tipo se utilizan para detectar si una puerta o compartimento se ha abierto para acceder a las dosis de medicamento. Esta información se registra y se utiliza para rastrear cuándo se tomaron las dosis.
 
