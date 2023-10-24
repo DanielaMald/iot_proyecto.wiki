@@ -19,7 +19,8 @@ Sobredosis y problemas de seguridad: La falta de comprensión de las indicacione
 
 Intervenciones para mejorar la adherencia: Se han desarrollado diversas estrategias y programas para abordar el problema de la adherencia a la medicación en adultos mayores. Estos incluyen recordatorios, envases de medicamentos con dosis predispuestas y la participación de cuidadores o familiares en el proceso de administración de medicamentos.
 
-Tecnología y salud digital: En los últimos años, ha habido un crecimiento en el uso de la tecnología y aplicaciones móviles para ayudar a los adultos mayores a recordar y administrar su medicación. Estas herramientas pueden ser útiles para mejorar la adherencia.
+Tecnología y salud digital: En los últimos años, ha habido un crecimiento en el uso de la tecnología y aplicaciones móviles para ayudar a los adultos mayores a recordar y administrar su medicación. Incluso hay pastilleros con pantalla digital, función de recordatorio de vibración, 
+puede configurar alarmas. Estas herramientas pueden ser útiles para mejorar la adherencia.
 
 #### 2.1 A quien afecta
 
