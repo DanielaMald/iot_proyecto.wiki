@@ -31,6 +31,9 @@ Así como también podría afectar a las madres con muchas ocupaciones y podría
 #### 2.2 Que soluciones existen
 
 ### 3. Objetivo general
+
+Mejorar el bienestar y prevenir algunos factores dañinos para la salud de los adultos mayores mediante el manejo adecuado de su medicacion para asi evitar el riesgo de una sobredosis o en caso de que se olvide tomar la medicacion en el momento requerido,esto nos brindara prevenir efectos negativos cuando un adulto mayor no cuente con la supervision de una persona responsable y tambien buscamos promover informacion segura sobre el medicamento que se consume.
+
 #### 3.1 Metas
 
 ### 4. Requerimientos tecnicos
