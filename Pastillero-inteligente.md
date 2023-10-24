@@ -24,7 +24,9 @@ puede configurar alarmas. Estas herramientas pueden ser útiles para mejorar la 
 
 #### 2.1 A quien afecta
 
-el no tener conocimiento sobre el uso de 
+Principalmente este proyecto, va enfocado a personas de la tercera edad para evitar el consumo excesivo de medicamentos o a su vez tener una forma de recordar a la persona, la hora y el tipo de medicamento que le toca, ya que muchas personas de la tercera edad son muy olvidadizos.
+Así como también podría afectar a las madres con muchas ocupaciones y podría ser de ayuda para no olvidar a que hora y que tipo de medicamentos le tocan a su hijo.
+
 
 #### 2.2 Que soluciones existen
 
